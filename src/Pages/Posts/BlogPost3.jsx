@@ -2,7 +2,6 @@ import React, { useEffect } from 'react';
 import '../../Components/Navbar/Navbar.css'
 import '../Blog/Blog.css'
 import { Link } from 'react-router-dom'
-import { Helmet } from 'react-helmet-async';
 import Navbar from '../../Components/Navbar/Navbar';
 import Footer from '../../Components/Footer/Footer';
 import Sharing from '../../Components/Sharing/Sharing';
@@ -18,23 +17,6 @@ function BlogPost3() {
 
   return (
     <div>
-        <Helmet>
-            <title>You Are One Mentor Away From Changing Your Life (Growth is Inevitable) - Andres Choque</title>
-            <meta name="description" content="How to Get a Mentor to Improve Your Life." />
-            
-            {/* OG Tags */}
-            <meta property="og:title" content="You Are One Mentor Away From Changing Your Life (Growth is Inevitable) - Andres Choque" />
-            <meta property="og:description" content="How to Get a Mentor to Improve Your Life." />
-            <meta property="og:image" content="https://andreschoque.com/static/media/blog3.2991cee7e0f37b52c2b8.jpg" />
-            <meta property="og:url" content="https://andreschoque.com/blog/you-are-one-mentor-away-from-changing-your-life" />
-            
-            {/* Twitter Tags */}
-            <meta name="twitter:card" content="summary_large_image" />
-            <meta name="twitter:title" content="You Are One Mentor Away From Changing Your Life (Growth is Inevitable) - Andres Choque" />
-            <meta name="twitter:description" content="How to Get a Mentor to Improve Your Life." />
-            <meta name="twitter:image" content="https://andreschoque.com/static/media/blog3.2991cee7e0f37b52c2b8.jpg" />
-            <meta name="twitter:url" content="https://andreschoque.com/blog/you-are-one-mentor-away-from-changing-your-life"/>
-        </Helmet>
 
         <div className='blog-post-header'>
             <div className='container'>

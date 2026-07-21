@@ -2,7 +2,6 @@ import React, { useEffect } from 'react';
 import '../../Components/Navbar/Navbar.css'
 import '../Blog/Blog.css'
 import { Link } from 'react-router-dom'
-import { Helmet } from 'react-helmet-async';
 import Navbar from '../../Components/Navbar/Navbar';
 import Footer from '../../Components/Footer/Footer';
 import Sharing from '../../Components/Sharing/Sharing';
@@ -18,23 +17,6 @@ useEffect(() => {
 
   return (
     <div>
-        <Helmet>
-            <title>The Power of Walking (10,000 Steps a day Changed My Life) - Andres Choque</title>
-            <meta name="description" content="How to learn code in a simple manner." />
-            
-            {/* OG Tags */}
-            <meta property="og:title" content="The Power of Walking (10,000 Steps a day Changed My Life) - Andres Choque" />
-            <meta property="og:description" content="What to learn from going on long walks." />
-            <meta property="og:image" content="https://andreschoque.com/static/media/blog5.e739eb5b601d11800327.jpg" />
-            <meta property="og:url" content="https://andreschoque.com/blog/the-power-of-walking" />
-            
-            {/* Twitter Tags */}
-            <meta name="twitter:card" content="summary_large_image" />
-            <meta name="twitter:title" content="The Power of Walking (10,000 Steps a day Changed My Life) - Andres Choque" />
-            <meta name="twitter:description" content="What to learn from going on long walks." />
-            <meta name="twitter:image" content="https://andreschoque.com/static/media/blog5.e739eb5b601d11800327.jpg" />
-            <meta name="twitter:url" content="https://andreschoque.com/blog/the-power-of-walking"/>
-        </Helmet>
 
         <div className='blog-post-header'>
             <div className='container'>

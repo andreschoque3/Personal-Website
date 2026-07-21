@@ -2,7 +2,6 @@ import React, { useEffect } from 'react';
 import '../../Components/Navbar/Navbar.css'
 import '../Blog/Blog.css'
 import { Link } from 'react-router-dom'
-import { Helmet } from 'react-helmet-async';
 import Navbar from '../../Components/Navbar/Navbar';
 import Footer from '../../Components/Footer/Footer';
 import Sharing from '../../Components/Sharing/Sharing';
@@ -18,25 +17,6 @@ function BlogPost2() {
 
   return (
     <div>
-
-      <Helmet>
-        <title>The Value of Travel and Where You Should Consider Going - Andres Choque</title>
-        <meta name="description" content="The Value of Travel" />
-        
-        {/* OG Tags */}
-        <meta property="og:title" content="The Value of Travel and Where You Should Consider Going - Andres Choque" />
-        <meta property="og:description" content="The Value of Travel" />
-        <meta property="og:image" content="	https://andreschoque.com/static/media/blog2.49fe8ff86e3aad5f22d5.jpg" />
-        <meta property="og:url" content="https://andreschoque.com/blog/the-value-of-travel" />
-        
-        {/* Twitter Tags */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="How to be Intentional After School (with 3 effective steps) - Andres Choque" />
-        <meta name="twitter:description" content="Ways to be Intentional After School" />
-        <meta name="twitter:image" content="	https://andreschoque.com/static/media/blog2.49fe8ff86e3aad5f22d5.jpg" />
-        <meta name="twitter:url" content="https://andreschoque.com/blog/the-value-of-travel"/>
-      </Helmet>
-
       
       <div className='blog-post-header'>
         <div className='container'>

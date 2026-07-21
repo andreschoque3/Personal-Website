@@ -9,7 +9,6 @@ import blog7 from '../Blog/Images/blog7.jpg'
 import '../../Components/Navbar/Navbar.css'
 import './Blog.css'
 import 'react-toastify/dist/ReactToastify.css';
-import { Helmet } from 'react-helmet-async';
 import Navbar from '../../Components/Navbar/Navbar';
 import Footer from '../../Components/Footer/Footer';
 import BlogBox from '../../Components/Divs/BlogBox';
@@ -86,25 +85,6 @@ function Blog() {
 
   return (
     <div>
-
-      <Helmet>
-          <title>Blog - Andres Choque</title>
-          <meta name="description" content="Collection of thoughts and reflections." />
-
-          {/* OG Tags */}
-          <meta property="og:title" content="Blog - Andres Choque" />
-          <meta property="og:description" content="Collection of thoughts and reflections." />
-          <meta property="og:image" content="https://andreschoque.com/static/media/blog-bg.2277007bd37bf0f0b73b.jpg" />
-          <meta property="og:url" content="https://andreschoque.com/blog" />
-          <meta property="og:type" content="website" />
-
-          {/* Twitter Tags */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content="Blog - Andres Choque" />
-          <meta name="twitter:description" content="Collection of thoughts and observations." />
-          <meta name="twitter:image" content="https://andreschoque.com/static/media/blog-bg.2277007bd37bf0f0b73b.jpg" />
-          <meta name="twitter:url" content="https://andreschoque.com/blog"/>
-      </Helmet>
 
         <div className='blog-header'>
           <div className='container'>

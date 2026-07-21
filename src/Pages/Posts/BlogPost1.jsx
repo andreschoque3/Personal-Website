@@ -2,7 +2,6 @@ import React, { useEffect } from 'react';
 import '../../Components/Navbar/Navbar.css'
 import '../Blog/Blog.css'
 import { Link } from 'react-router-dom'
-import { Helmet } from 'react-helmet-async';
 import Navbar from '../../Components/Navbar/Navbar';
 import Footer from '../../Components/Footer/Footer';
 import Sharing from '../../Components/Sharing/Sharing';
@@ -18,24 +17,6 @@ function BlogPost1() {
 
   return (
     <div>
-
-      <Helmet>
-        <title>How to be Intentional After School (With 3 Effective Steps) - Andres Choque</title>
-        <meta name="description" content="Ways to be Intentional After School." />
-        
-        {/* OG Tags */}
-        <meta property="og:title" content="How to be Intentional After School (With 3 Effective Steps) - Andres Choque" />
-        <meta property="og:description" content="Ways to be Intentional After School." />
-        <meta property="og:image" content="https://andreschoque.com/static/media/blog1.cf50d92bc2ab70c1d5fa.jpg" />
-        <meta property="og:url" content="https://andreschoque.com/blog/how-to-be-intentional-after-school" />
-        
-        {/* Twitter Tags */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="How to be Intentional After School (With 3 Effective Steps) - Andres Choque" />
-        <meta name="twitter:description" content="Ways to be Intentional After School." />
-        <meta name="twitter:image" content="https://andreschoque.com/static/media/blog1.cf50d92bc2ab70c1d5fa.jpg" />
-        <meta name="twitter:url" content="https://andreschoque.com/blog/how-to-be-intentional-after-school"/>
-      </Helmet>
 
       
       <div className='blog-post-header'>

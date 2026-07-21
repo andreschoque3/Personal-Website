@@ -1,6 +1,5 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { ToastContainer } from 'react-toastify';
-import { HelmetProvider } from 'react-helmet-async';
 import './App.css';
 import Home from './Pages/Home/Home';
 import Blog from './Pages/Blog/Blog';
@@ -16,7 +15,6 @@ import Coaching from './Pages/Coaching/Coaching';
 
 function App() {
   return (
-    <HelmetProvider>
       <div className="App">
       <BrowserRouter
         future={{
@@ -40,7 +38,6 @@ function App() {
       </BrowserRouter>
       <ToastContainer/>
     </div>
-    </HelmetProvider>
   );
 }
 

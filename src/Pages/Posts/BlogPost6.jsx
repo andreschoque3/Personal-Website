@@ -2,7 +2,6 @@ import React, { useEffect } from 'react';
 import '../../Components/Navbar/Navbar.css'
 import '../Blog/Blog.css'
 import { Link } from 'react-router-dom'
-import { Helmet } from 'react-helmet-async';
 import Navbar from '../../Components/Navbar/Navbar';
 import Footer from '../../Components/Footer/Footer';
 import Sharing from '../../Components/Sharing/Sharing';
@@ -18,23 +17,6 @@ useEffect(() => {
 
   return (
     <div>
-        <Helmet>
-            <title>Facing Fear (How to Use Fear to Your Advantage) - Andres Choque</title>
-            <meta name="description" content="What to learn from fear." />
-            
-            {/* OG Tags */}
-            <meta property="og:title" content="Facing Fear (How to Use Fear to Your Advantage) - Andres Choque" />
-            <meta property="og:description" content="What to learn from fear." />
-            <meta property="og:image" content="https://andreschoque.com/static/media/blog6.a7c5559128545621c6e0.jpg" />
-            <meta property="og:url" content="https://andreschoque.com/blog/facing-fear" />
-            
-            {/* Twitter Tags */}
-            <meta name="twitter:card" content="summary_large_image" />
-            <meta name="twitter:title" content="Facing Fear (How to Use Fear to Your Advantage) - Andres Choque" />
-            <meta name="twitter:description" content="What to learn from fear." />
-            <meta name="twitter:image" content="https://andreschoque.com/static/media/blog6.a7c5559128545621c6e0.jpg" />
-            <meta name="twitter:url" content="https://andreschoque.com/blog/facing-fear"/>
-        </Helmet>
 
         <div className='blog-post-header'>
             <div className='container'>
