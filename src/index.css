@@ -1,8 +1,13 @@
 * {
   margin: 0;
   padding: 0;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Roboto Mono', monospace;
   box-sizing: border-box;
+
+/* color scheme*/
+  --primary-black: #161616;
+  --primary-white: #fffcf2;
+
 }
 
 html {
@@ -10,8 +15,6 @@ html {
 }
 
 body {
-  background: black;
-  color: white;
+  background: var(--primary-black);
+  color: var(--primary-white);
 }
-
-@import 'react-toastify/dist/ReactToastify.css';
